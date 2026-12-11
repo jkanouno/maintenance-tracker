@@ -1,0 +1,9 @@
+-- Local seed file (runs after migrations on `supabase db reset`).
+--
+-- Example data is per user, so it can't be inserted here before anyone signs in.
+-- Instead, sign in from the app and call:
+--
+--   await supabase.rpc('seed_demo_data')
+--
+-- which fills that account with the demo home, items, records and warranties.
+-- See public.seed_demo_data() in the initial migration.

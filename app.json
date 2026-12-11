@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "Paper Trail",
+    "slug": "paper-trail",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "papertrail",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "icon": "./assets/expo.icon"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Paper Trail",
+      "shortName": "Paper Trail",
+      "themeColor": "#1F4FA8",
+      "backgroundColor": "#F3F5F8"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F3F5F8",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Paper Trail uses the camera to take photos of repair invoices and warranties."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Paper Trail uses your photos so you can add an invoice you already photographed."
+        }
+      ],
+      "expo-sqlite",
+      "expo-status-bar",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "a56b5189-ca17-429f-89fe-589fbcc6894e"
+      }
+    }
+  }
+}
